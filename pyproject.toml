@@ -12,15 +12,15 @@ package-mode = false
 python = "^3.15.2"
 alembic = "^1.18.4"
 alembic-utils = "^0.8.8"
-asyncpg = ">=0.31,<0.33"
-fastapi = ">=0.135.2,<0.163.0"
-httpx = "^0.28.1"
+asyncpg = ">=0.31"
+fastapi = ">=0.135.2"
+httpx = "^0.29.0"
 psycopg2-binary = "^2.9.11"
 pydantic = "^2.12.5"
 pydantic-settings = "^2.13.1"
 sqlalchemy = { version = "^2.0.48", extras = ["asyncio"] }
-sqlalchemy-utils = ">=0.42.1,<0.44.0"
-sqlmodel = ">=0.0.37,<0.0.49"
+sqlalchemy-utils = ">=0.42.1"
+sqlmodel = ">=0.0.37"
 
 [tool.poetry.group.test.dependencies]
 coverage = "^7.13.5"
@@ -38,14 +38,14 @@ pytest-xdist = { version = "^3.8.0", extras = ["psutil"] }
 [tool.poetry.group.dev.dependencies]
 black = "^26.3.1"
 click = "^8.3.1"
-configupdater = "^3.1.1"
-devtools = "^0.12.2"
-isort = ">=8.0.1,<10.0.0"
+configupdater = "^4.2"
+devtools = "^0.13.0"
+isort = ">=8.0.1"
 pre-commit = "^4.5.1"
 ruamel-yaml = "^0.19.1"
-tomlkit = ">=0.14,<0.16"
+tomlkit = ">=0.14"
 tox = "^4.50.3"
-uvicorn = { version = ">=0.42,<0.55", extras = ["standard"] }
+uvicorn = { version = ">=0.42", extras = ["standard"] }
 
 [build-system]
 requires = ["poetry-core"]
