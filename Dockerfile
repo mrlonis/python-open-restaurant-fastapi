@@ -3,7 +3,7 @@ FROM python:3.15
 RUN apt-get update --fix-missing \
     && apt-get install -f -y \
     && apt-get upgrade -y \
-    && apt-get install -y curl lsb-release iputils-ping iproute2 telnet
+    && apt-get install -y curl lsb-release iputils-ping iproute2 telnet libpq
 
 RUN pip install --upgrade pip
 
