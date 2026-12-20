@@ -8,11 +8,11 @@ updates:
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
-      interval: 'monthly'
+      interval: 'daily'
   - package-ecosystem: 'pip'
     directory: '/'
     schedule:
-      interval: 'monthly'
+      interval: 'daily'
     allow:
       - dependency-type: 'all'
     open-pull-requests-limit: 5
@@ -44,4 +44,4 @@ updates:
   - package-ecosystem: 'gitsubmodule'
     directory: '/'
     schedule:
-      interval: 'weekly'
+      interval: 'daily'
