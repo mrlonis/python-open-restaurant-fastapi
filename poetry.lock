@@ -320,14 +320,14 @@ files = [
 
 [[package]]
 name = "configupdater"
-version = "4.2"
+version = "4.3"
 description = "Parser like ConfigParser but for updating configuration files"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "configupdater-4.2-py3-none-any.whl", hash = "sha256:20d8803f61bee61bee7120450ce21f57a7536ae3ce10e773f427191c09cd88e4"},
-    {file = "configupdater-4.2.tar.gz", hash = "sha256:b1ae72b09870365a00fc89068d233404ead65b9cf90b75ea2198408fe24b4a76"},
+    {file = "configupdater-4.3-py3-none-any.whl", hash = "sha256:a1e0aa7703844a48cfb3d22c11f4ad5350ce2f113b91a35ff105340dcfd6b09a"},
+    {file = "configupdater-4.3.tar.gz", hash = "sha256:8adca5924f1f26c74ae39ab99edd36fa69157daab696de21f4ef3ac08bfb7bbd"},
 ]
 
 [[package]]
@@ -547,14 +547,14 @@ tests = ["asttokens (>=2.1.0)", "coverage-enable-subprocess", "coverage[toml]", 
 
 [[package]]
 name = "fastapi"
-version = "0.169.1"
+version = "0.170.2"
 description = "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "fastapi-0.169.1-py3-none-any.whl", hash = "sha256:36fc8b54417050d6f22dda732c604764e0a433130430019cca8b9ade5ebca995"},
-    {file = "fastapi-0.169.1.tar.gz", hash = "sha256:2c3bdf812f96a5c4da374312e888acf53616422f1bd37245ad012d8fd8fb1538"},
+    {file = "fastapi-0.170.2-py3-none-any.whl", hash = "sha256:2ca4cbef1a1bcc0a948802a65b713d07edd2bc47c47fcca001cc8b7926738b15"},
+    {file = "fastapi-0.170.2.tar.gz", hash = "sha256:fc899877963fd03556655e6cd7b470f232911b9d156c00c4cfed686858d58efa"},
 ]
 
 [package.dependencies]
@@ -2249,14 +2249,14 @@ url = ["furl (>=0.4.1)"]
 
 [[package]]
 name = "sqlmodel"
-version = "0.0.53"
+version = "0.0.56"
 description = "SQLModel, SQL databases in Python, designed for simplicity, compatibility, and robustness."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "sqlmodel-0.0.53-py3-none-any.whl", hash = "sha256:a04f43a408d028940c0943cd5a4d855c030e741878c18bb2e4ff7cffb3998de8"},
-    {file = "sqlmodel-0.0.53.tar.gz", hash = "sha256:9afccb5f4e4c11241198d20f6c9f5258ab06d159db20271c0f3c1da9dc9dd3af"},
+    {file = "sqlmodel-0.0.56-py3-none-any.whl", hash = "sha256:f9509419edfcb6fad9fca39ad5daa3ec985f4c1067ea823823f3a98ebf7c34c3"},
+    {file = "sqlmodel-0.0.56.tar.gz", hash = "sha256:41676bbba97cbf61785a8f157343ccde8b076ba5c122fe94af33a9c27dbe2387"},
 ]
 
 [package.dependencies]
